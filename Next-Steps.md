@@ -75,7 +75,6 @@ Logging is currently handled via IKM options that enable logging to an external 
  * Use of internal Oracle logging would be ideal. Initial research suggested that the ODI console is not available to IKMs for logging. There may be a better place for it to go.
  * Batch Success logging could provide a count of milliseconds since the previous success/failure to provide basic benchmarking.
  * Batch Failure logging currently provides a failed batch number (the document name in context has no meaning since it is a UUID) which can be looked up to determine failed documents. Aggregating identifying information from the source query here would be better.
- * 
+
  # Misc
  * Basic code cleanup and refactoring would help future development. An additional IKM task could be used to hold functions to clean the code up a bit.
- * 
